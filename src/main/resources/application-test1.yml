@@ -1,0 +1,10 @@
+server:
+  port: 7770
+
+stub:
+  delay:
+    seconds: 2
+
+logging:
+  file:
+    name: logs/processing-stub-test1.log

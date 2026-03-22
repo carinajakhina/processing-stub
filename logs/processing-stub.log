@@ -1,0 +1,133 @@
+2026-03-22T00:19:20.262+05:00  INFO 15384 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : Starting ProcessingStubApplicationTests using Java 25.0.2 with PID 15384 (started by rkari in D:\ibs\processing-stub)
+2026-03-22T00:19:20.264+05:00 DEBUG 15384 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-03-22T00:19:20.265+05:00  INFO 15384 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-03-22T00:19:23.159+05:00  INFO 15384 --- [processing-stub] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-03-22T00:19:23.248+05:00  INFO 15384 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : Started ProcessingStubApplicationTests in 3.709 seconds (process running for 5.994)
+2026-03-22T15:23:09.057+05:00  INFO 17928 --- [processing-stub] [main] c.e.p.ProcessingStubApplication          : Starting ProcessingStubApplication using Java 25.0.2 with PID 17928 (D:\ibs\processing-stub\target\classes started by rkari in D:\ibs\processing-stub)
+2026-03-22T15:23:09.060+05:00 DEBUG 17928 --- [processing-stub] [main] c.e.p.ProcessingStubApplication          : Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-03-22T15:23:09.061+05:00  INFO 17928 --- [processing-stub] [main] c.e.p.ProcessingStubApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-03-22T15:23:10.403+05:00  INFO 17928 --- [processing-stub] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-03-22T15:23:10.424+05:00  INFO 17928 --- [processing-stub] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-22T15:23:10.425+05:00  INFO 17928 --- [processing-stub] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-22T15:23:10.500+05:00  INFO 17928 --- [processing-stub] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1375 ms
+2026-03-22T15:23:11.234+05:00  INFO 17928 --- [processing-stub] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-03-22T15:23:11.310+05:00  INFO 17928 --- [processing-stub] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-03-22T15:23:11.316+05:00  INFO 17928 --- [processing-stub] [main] c.e.p.ProcessingStubApplication          : Started ProcessingStubApplication in 3.03 seconds (process running for 3.784)
+2026-03-22T15:23:20.230+05:00  INFO 17928 --- [processing-stub] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-22T15:23:20.244+05:00  INFO 17928 --- [processing-stub] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-22T16:05:34.160+05:00  INFO 15620 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : Starting ProcessingStubApplicationTests using Java 25.0.2 with PID 15620 (started by rkari in D:\ibs\processing-stub)
+2026-03-22T16:05:34.164+05:00 DEBUG 15620 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-03-22T16:05:34.166+05:00  INFO 15620 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-03-22T16:05:37.242+05:00  INFO 25080 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : Starting ProcessingStubApplicationTests using Java 25.0.2 with PID 25080 (started by rkari in D:\ibs\processing-stub)
+2026-03-22T16:05:37.247+05:00 DEBUG 25080 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : Running with Spring Boot v4.0.4, Spring v7.0.6
+2026-03-22T16:05:37.248+05:00  INFO 25080 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-03-22T16:05:37.579+05:00  INFO 15620 --- [processing-stub] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-03-22T16:05:37.721+05:00  INFO 15620 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : Started ProcessingStubApplicationTests in 4.48 seconds (process running for 7.033)
+2026-03-22T16:05:39.977+05:00  INFO 25080 --- [processing-stub] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-03-22T16:05:40.051+05:00  INFO 25080 --- [processing-stub] [main] c.e.p.ProcessingStubApplicationTests     : Started ProcessingStubApplicationTests in 3.667 seconds (process running for 6.385)
+2026-03-22 18:30:51 - Starting ProcessingStubApplication using Java 1.8.0_471 on Karina with PID 12584 (D:\ibs\processing-stub\target\classes started by rkari in D:\ibs\processing-stub)
+2026-03-22 18:30:51 - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-03-22 18:30:51 - No active profile set, falling back to 1 default profile: "default"
+2026-03-22 18:30:52 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-22 18:30:52 - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2026-03-22 18:30:53 - Tomcat initialized with port(s): 8080 (http)
+2026-03-22 18:30:53 - Starting service [Tomcat]
+2026-03-22 18:30:53 - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-03-22 18:30:53 - Initializing Spring embedded WebApplicationContext
+2026-03-22 18:30:53 - Root WebApplicationContext: initialization completed in 1564 ms
+2026-03-22 18:30:53 - HikariPool-1 - Starting...
+2026-03-22 18:30:53 - HikariPool-1 - Start completed.
+2026-03-22 18:30:53 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-03-22 18:30:53 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-22 18:30:53 - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-03-22 18:30:53 - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-03-22 18:30:53 - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-03-22 18:30:53 - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-03-22 18:30:53 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-22 18:30:54 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-22 18:30:54 - Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-03-22 18:30:54 - Tomcat started on port(s): 8080 (http) with context path ''
+2026-03-22 18:30:54 - Started ProcessingStubApplication in 3.398 seconds (JVM running for 3.868)
+2026-03-22 18:31:32 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-22 18:31:32 - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-03-22 18:31:32 - HikariPool-1 - Shutdown initiated...
+2026-03-22 18:31:32 - HikariPool-1 - Shutdown completed.
+2026-03-22 19:03:31 - Starting ProcessingStubApplicationTests using Java 25.0.2 on Karina with PID 23484 (started by rkari in D:\ibs\processing-stub)
+2026-03-22 19:03:31 - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-03-22 19:03:31 - No active profile set, falling back to 1 default profile: "default"
+2026-03-22 19:03:32 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-22 19:03:32 - Finished Spring Data repository scanning in 7 ms. Found 0 JPA repository interfaces.
+2026-03-22 19:03:33 - HikariPool-1 - Starting...
+2026-03-22 19:03:33 - HikariPool-1 - Start completed.
+2026-03-22 19:03:33 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-22 19:03:34 - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-03-22 19:03:34 - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-03-22 19:03:34 - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-03-22 19:03:34 - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-03-22 19:03:34 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-22 19:03:35 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-22 19:03:35 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-03-22 19:03:36 - Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-03-22 19:03:36 - Started ProcessingStubApplicationTests in 5.288 seconds (JVM running for 6.381)
+2026-03-22 19:03:36 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-22 19:03:36 - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-03-22 19:03:36 - HikariPool-1 - Shutdown initiated...
+2026-03-22 19:03:36 - HikariPool-1 - Shutdown completed.
+2026-03-22 19:11:57 - Starting ProcessingStubApplicationTests using Java 25.0.2 on Karina with PID 21368 (started by rkari in D:\ibs\processing-stub)
+2026-03-22 19:11:57 - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-03-22 19:11:57 - No active profile set, falling back to 1 default profile: "default"
+2026-03-22 19:11:58 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-22 19:11:58 - Finished Spring Data repository scanning in 9 ms. Found 0 JPA repository interfaces.
+2026-03-22 19:11:58 - HikariPool-1 - Starting...
+2026-03-22 19:11:59 - HikariPool-1 - Start completed.
+2026-03-22 19:11:59 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-22 19:11:59 - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-03-22 19:11:59 - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-03-22 19:11:59 - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-03-22 19:11:59 - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-03-22 19:11:59 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-22 19:12:00 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-22 19:12:00 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-03-22 19:12:01 - Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-03-22 19:12:01 - Started ProcessingStubApplicationTests in 4.62 seconds (JVM running for 5.591)
+2026-03-22 19:12:01 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-22 19:12:01 - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-03-22 19:12:01 - HikariPool-1 - Shutdown initiated...
+2026-03-22 19:12:01 - HikariPool-1 - Shutdown completed.
+2026-03-22 19:12:18 - Starting ProcessingStubApplication v1.0.0 using Java 1.8.0_471 on Karina with PID 8700 (D:\ibs\processing-stub\target\processing-stub-1.0.0.jar started by rkari in D:\ibs\processing-stub)
+2026-03-22 19:12:18 - Running with Spring Boot v2.7.18, Spring v5.3.31
+2026-03-22 19:12:18 - No active profile set, falling back to 1 default profile: "default"
+2026-03-22 19:12:19 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-22 19:12:19 - Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+2026-03-22 19:12:19 - Tomcat initialized with port(s): 8080 (http)
+2026-03-22 19:12:19 - Starting service [Tomcat]
+2026-03-22 19:12:19 - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-03-22 19:12:20 - Initializing Spring embedded WebApplicationContext
+2026-03-22 19:12:20 - Root WebApplicationContext: initialization completed in 1988 ms
+2026-03-22 19:12:20 - HikariPool-1 - Starting...
+2026-03-22 19:12:20 - HikariPool-1 - Start completed.
+2026-03-22 19:12:20 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-03-22 19:12:20 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-22 19:12:20 - HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-03-22 19:12:21 - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-03-22 19:12:21 - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-03-22 19:12:21 - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-03-22 19:12:21 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-22 19:12:21 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-22 19:12:22 - Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-03-22 19:12:22 - Tomcat started on port(s): 8080 (http) with context path ''
+2026-03-22 19:12:22 - Started ProcessingStubApplication in 4.677 seconds (JVM running for 5.247)
+2026-03-22 19:15:24 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-22 19:15:24 - Initializing Servlet 'dispatcherServlet'
+2026-03-22 19:15:24 - Completed initialization in 0 ms
+2026-03-22 19:15:24 - GET /v2/checkAccount called with acc=1234567890, days=2
+2026-03-22 19:15:37 - POST /v2/payment called with bankCode=22, request=com.example.processingstub.model.PaymentRequest@19895ef3
+2026-03-22 19:15:42 - DELETE /v1/transactions/cleare/123 called, delaying for 1 seconds
+2026-03-22 19:15:43 - Transaction 123 cleared successfully
+2026-03-22 19:15:54 - Init duration for springdoc-openapi is: 246 ms
+2026-03-22 19:34:37 - GET /v2/checkAccount called with acc=1234567890, days=2
+2026-03-22 19:35:33 - POST /v2/payment called with bankCode=22, request=com.example.processingstub.model.PaymentRequest@26cbbef2
+2026-03-22 19:37:50 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-22 19:37:50 - HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2026-03-22 19:37:50 - HikariPool-1 - Shutdown initiated...
+2026-03-22 19:37:50 - HikariPool-1 - Shutdown completed.
